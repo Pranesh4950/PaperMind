@@ -1,0 +1,228 @@
+{
+  "dataset_name": "PaperMind UAV Navigation and Path Planning Collection",
+  "selection_note": "20 selected PDFs plus 2 reserve PDFs. Broad UAV path-planning/obstacle-avoidance coverage; not a DRL-only corpus.",
+  "selected_count": 20,
+  "reserve_count": 2,
+  "papers": [
+    {
+      "document_id": "paper_001",
+      "filename": "selected_20/paper_001_simplified_unstructured_mesh_based_uav_path_planning_method_using_octree_overlap_detection.pdf",
+      "title_from_pdf": "Simplified Unstructured-Mesh Based UAV Path Planning Method Using Octree Overlap Detection",
+      "doi_detected_in_pdf": "10.1109/TIV.2024.3367771",
+      "page_count": 13,
+      "topic": "3D path planning; octree/unstructured mesh; A*",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/1. Simplified_Unstructured-Mesh_Based_UAV_Path_Planning_Method_Using_Octree_Overlap_Detection.pdf"
+    },
+    {
+      "document_id": "paper_002",
+      "filename": "selected_20/paper_002_computationally_efficient_obstacle_avoidance_trajectory_planner_for_uavs_based_on_heuristi.pdf",
+      "title_from_pdf": "Computationally Efficient Obstacle Avoidance Trajectory Planner for UAVs Based on Heuristic Angular Search Method",
+      "doi_detected_in_pdf": "10.1109/IROS45743.2020.9340778",
+      "page_count": 7,
+      "topic": "Obstacle-avoidance trajectory planning; heuristic angular search",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/2. Computationally_Efficient_Obstacle_Avoidance_Trajectory_Planner_for_UAVs_Based_on_Heuristic_Angular_Search_Method.pdf"
+    },
+    {
+      "document_id": "paper_003",
+      "filename": "selected_20/paper_003_obstacle_avoidance_of_a_uav_using_fast_monocular_depth_estimation_for_a_wide_stereo_camera.pdf",
+      "title_from_pdf": "Obstacle Avoidance of a UAV Using Fast Monocular Depth Estimation for a Wide Stereo Camera",
+      "doi_detected_in_pdf": "10.1109/TIE.2024.3429611",
+      "page_count": 11,
+      "topic": "Learning-based monocular depth estimation; UAV obstacle avoidance",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/3. Obstacle_Avoidance_of_a_UAV_Using_Fast_Monocular_Depth_Estimation_for_a_Wide_Stereo_Camera.pdf"
+    },
+    {
+      "document_id": "paper_004",
+      "filename": "selected_20/paper_004_uav_obstacle_avoidance_path_planning_based_on_improved_artificial_potential_field_method.pdf",
+      "title_from_pdf": "UAV Obstacle Avoidance Path Planning Based on Improved Artificial Potential Field Method",
+      "doi_detected_in_pdf": "10.1109/ACSAT63853.2024.10823799",
+      "page_count": 4,
+      "topic": "Artificial potential field (APF) obstacle avoidance",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/4. UAV_Obstacle_Avoidance_Path_Planning_Based_on_Improved_Artificial_Potential_Field_Method.pdf"
+    },
+    {
+      "document_id": "paper_005",
+      "filename": "selected_20/paper_005_3d_uav_trajectory_planning_with_obstacle_avoidance_for_uav_enabled_time_constrained_data_c.pdf",
+      "title_from_pdf": "3D UAV Trajectory Planning With Obstacle Avoidance for UAV-Enabled Time-Constrained Data Collection Systems",
+      "doi_detected_in_pdf": "10.1109/TVT.2024.3419842",
+      "page_count": 15,
+      "topic": "3D trajectory planning; obstacle avoidance; time-constrained data collection",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/5. 3D_UAV_Trajectory_Planning_With_Obstacle_Avoidance_for_UAV-Enabled_Time-Constrained_Data_Collection_Systems.pdf"
+    },
+    {
+      "document_id": "paper_006",
+      "filename": "selected_20/paper_006_path_planning_techniques_for_unmanned_aerial_vehicles_a_review_solutions_and_challenges.pdf",
+      "title_from_pdf": "Path Planning Techniques for Unmanned Aerial Vehicles: A Review, Solutions, and Challenges",
+      "doi_detected_in_pdf": "10.1016/j.comcom.2019.10.014",
+      "page_count": 30,
+      "topic": "Survey: UAV path-planning methods and challenges; includes RL coverage",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/6. Path planning techniques for unmanned aerial vehicles: A review, solutions,\nand challenges.pdf"
+    },
+    {
+      "document_id": "paper_007",
+      "filename": "selected_20/paper_007_survey_of_uav_motion_planning.pdf",
+      "title_from_pdf": "Survey of UAV Motion Planning",
+      "doi_detected_in_pdf": "10.1049/iet-csr.2020.0004",
+      "page_count": 8,
+      "topic": "Survey: UAV motion planning and trajectory optimization",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/7. Survey of UAV motion planning.pdf"
+    },
+    {
+      "document_id": "paper_008",
+      "filename": "selected_20/paper_008_path_planning_for_autonomous_drones_challenges_and_future_directions.pdf",
+      "title_from_pdf": "Path Planning for Autonomous Drones: Challenges and Future Directions",
+      "doi_detected_in_pdf": "10.3390/drones7030169",
+      "page_count": 18,
+      "topic": "Survey: autonomous-drone path planning; includes RL coverage",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/8. Path Planning for Autonomous Drones: Challenges and Future Directions.pdf"
+    },
+    {
+      "document_id": "paper_009",
+      "filename": "selected_20/paper_009_uav_path_planning_using_optimization_approaches_a_survey.pdf",
+      "title_from_pdf": "UAV Path Planning Using Optimization Approaches: A Survey",
+      "doi_detected_in_pdf": "10.1007/s11831-022-09742-7",
+      "page_count": 52,
+      "topic": "Survey: optimization approaches; includes DRL/RL coverage",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/9. UAV Path Planning Using Optimization Approaches: A Survey.pdf"
+    },
+    {
+      "document_id": "paper_010",
+      "filename": "selected_20/paper_010_uav_path_planning_based_on_improved_a_and_dwa_algorithms.pdf",
+      "title_from_pdf": "UAV Path Planning Based on Improved A* and DWA Algorithms",
+      "doi_detected_in_pdf": "10.1155/2021/4511252",
+      "page_count": 12,
+      "topic": "A* and Dynamic Window Approach (DWA)",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/10. UAV Path Planning Based on Improved A∗ and DWA Algorithms.pdf"
+    },
+    {
+      "document_id": "paper_011",
+      "filename": "selected_20/paper_011_ef_ttoa_development_of_a_uav_path_planner_and_obstacle_avoidance_control_framework_for_sta.pdf",
+      "title_from_pdf": "EF-TTOA: Development of a UAV Path Planner and Obstacle Avoidance Control Framework for Static and Moving Obstacles",
+      "doi_detected_in_pdf": "10.3390/drones7060359",
+      "page_count": 16,
+      "topic": "UAV path planning and obstacle avoidance for static/moving obstacles",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/11. Development of a UAV Path Planner and Obstacle.pdf"
+    },
+    {
+      "document_id": "paper_012",
+      "filename": "selected_20/paper_012_uav_dynamic_path_planning_based_on_obstacle_position_prediction_in_an_unknown_environment.pdf",
+      "title_from_pdf": "UAV Dynamic Path Planning Based on Obstacle Position Prediction in an Unknown Environment",
+      "doi_detected_in_pdf": "10.1109/ACCESS.2021.3128295",
+      "page_count": 13,
+      "topic": "Dynamic obstacle prediction; modified APF",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/12. UAV_Dynamic_Path_Planning_Based_on_Obstacle_Position_Prediction_in_an_Unknown_Environment.pdf"
+    },
+    {
+      "document_id": "paper_013",
+      "filename": "selected_20/paper_013_a_review_of_uav_path_planning_algorithms_and_obstacle_avoidance_methods_for_remote_sensing.pdf",
+      "title_from_pdf": "A Review of UAV Path-Planning Algorithms and Obstacle Avoidance Methods for Remote Sensing Applications",
+      "doi_detected_in_pdf": "10.3390/rs16214019",
+      "page_count": 35,
+      "topic": "Survey: UAV path planning and obstacle avoidance; includes RL coverage",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/13. A Review of UAV Path-Planning Algorithms and Obstacle Avoidance Methods for Remote Sensing Applications.pdf"
+    },
+    {
+      "document_id": "paper_014",
+      "filename": "selected_20/paper_014_real_time_local_obstacle_avoidance_and_trajectory_tracking_control_of_quadrotor_uavs_with.pdf",
+      "title_from_pdf": "Real-Time Local Obstacle Avoidance and Trajectory Tracking Control of Quadrotor UAVs With Suspended Payload in Complex Environments",
+      "doi_detected_in_pdf": "10.1109/ACCESS.2023.3344578",
+      "page_count": 13,
+      "topic": "Quadrotor obstacle avoidance and trajectory tracking with suspended payload",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/15. 3D Obstacle-Avoidance for an Unmanned Aerial Vehicle Based on the Improved Artificial Potential Field Method.pdf"
+    },
+    {
+      "document_id": "paper_015",
+      "filename": "selected_20/paper_015_uav_formation_obstacle_avoidance_control_algorithm_based_on_improved_artificial_potential.pdf",
+      "title_from_pdf": "UAV Formation Obstacle Avoidance Control Algorithm Based on Improved Artificial Potential Field and Consensus",
+      "doi_detected_in_pdf": "10.1007/s42405-021-00407-6",
+      "page_count": 15,
+      "topic": "Multi-UAV formation obstacle avoidance; APF and consensus",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/16. UAV Formation Obstacle Avoidance Control Algorithm Based on Improved Artificial Potential Field and Consensus.pdf"
+    },
+    {
+      "document_id": "paper_016",
+      "filename": "selected_20/paper_016_collision_free_trajectory_following_with_augmented_artificial_potential_field_using_uavs.pdf",
+      "title_from_pdf": "Collision-Free Trajectory Following With Augmented Artificial Potential Field Using UAVs",
+      "doi_detected_in_pdf": "10.1109/ACCESS.2023.3303109",
+      "page_count": 15,
+      "topic": "Trajectory following and collision avoidance; augmented APF",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/18. Goricanec et al. (2023) — Collision-Free Trajectory Following With Augmented Artificial Potential Field Using UAVs.pdf"
+    },
+    {
+      "document_id": "paper_017",
+      "filename": "selected_20/paper_017_a_dynamic_artificial_potential_field_d_apf_uav_path_planning_technique_for_following_groun.pdf",
+      "title_from_pdf": "A Dynamic Artificial Potential Field (D-APF) UAV Path Planning Technique for Following Ground Moving Targets",
+      "doi_detected_in_pdf": "10.1109/ACCESS.2020.3032929",
+      "page_count": 17,
+      "topic": "Dynamic APF; following moving ground targets",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/19. A Dynamic Artificial Potential Field (D-APF) UAV Path Planning Technique for Following Ground Moving Targets.pdf"
+    },
+    {
+      "document_id": "paper_018",
+      "filename": "selected_20/paper_018_path_planning_for_unmanned_aerial_vehicle_a_star_guided_potential_field_method.pdf",
+      "title_from_pdf": "Path Planning for Unmanned Aerial Vehicle: A-Star-Guided Potential Field Method",
+      "doi_detected_in_pdf": "10.3390/drones9080545",
+      "page_count": 32,
+      "topic": "A*-guided potential field planning",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/22. Path Planning for Unmanned Aerial Vehicle: A-Star-Guided Potential field.pdf"
+    },
+    {
+      "document_id": "paper_019",
+      "filename": "selected_20/paper_019_urban_low_altitude_uav_path_planning_by_fusing_an_enhanced_a_algorithm_with_an_adaptive_ar.pdf",
+      "title_from_pdf": "Urban Low-Altitude UAV Path Planning by Fusing an Enhanced A* Algorithm With an Adaptive Artificial Potential Field Method",
+      "doi_detected_in_pdf": "10.1038/s41598-026-45160-6",
+      "page_count": 26,
+      "topic": "Urban low-altitude planning; enhanced A* and adaptive APF",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/23. Urban Low-Altitude UAV Path Planning by Fusing an Enhanced A Algorithm with an Adaptive Artificial Potential Field Method.pdf"
+    },
+    {
+      "document_id": "paper_020",
+      "filename": "selected_20/paper_020_obstacle_avoidance_path_planning_for_unmanned_aerial_vehicle_in_workshops_based_on_paramet.pdf",
+      "title_from_pdf": "Obstacle Avoidance Path Planning for Unmanned Aerial Vehicle in Workshops Based on Parameter-Optimized Artificial Potential Field A* Algorithm",
+      "doi_detected_in_pdf": "10.3390/machines13100967",
+      "page_count": 25,
+      "topic": "Workshop obstacle avoidance; optimized APF and A*",
+      "selection_status": "selected",
+      "source_archive_filename": "pdfs/24. Obstacle Avoidance Path Planning for Unmanned Aerial Vehicle in Workshops Based on Parameter-Optimized Artificial Potential Field A Algorithm*.pdf"
+    },
+    {
+      "document_id": null,
+      "filename": "reserve_2/reserve_14_review_of_unmanned_aerial_vehicle_obstacle_avoidance_planning_based_on_artificial_potentia.pdf",
+      "title_from_pdf": "Review of Unmanned Aerial Vehicle Obstacle Avoidance Planning Based on Artificial Potential Field",
+      "doi_detected_in_pdf": "10.54254/2755-2721/10/20230141",
+      "page_count": 9,
+      "topic": "APF-focused UAV obstacle-avoidance review",
+      "selection_status": "reserve",
+      "source_archive_filename": "pdfs/14. Review of Unmanned Aerial Vehicle Obstacle Avoidance Planning Based on Artificial Potential Field.pdf"
+    },
+    {
+      "document_id": null,
+      "filename": "reserve_2/reserve_19_collision_free_path_planning_for_uavs_using_efficient_artificial_potential_field_algorithm.pdf",
+      "title_from_pdf": "Collision-Free Path Planning for UAVs Using Efficient Artificial Potential Field Algorithm",
+      "doi_detected_in_pdf": "10.1109/VTC2021-Spring51267.2021.9448937",
+      "page_count": 5,
+      "topic": "Short conference paper: APF-based collision-free path planning",
+      "selection_status": "reserve",
+      "source_archive_filename": "pdfs/21. Collision-free Path Planning for UAVs using Efficient Artificial Potential Field Algorithm.pdf"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+    "document_id": "paper_004_uav_obstacle_avoidance_path_planning_based_on_improved_artificial_potential_field_method",
+    "title": {
+        "value": "UAV Obstacle Avoidance Path Planning Based on Improved Artificial Potential Field Method",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Mingrui Li",
+            "Ligang Quan",
+            "Qiaosong Li",
+            "Da Li",
+            "Zaifeng Li",
+            "Wei Ding"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.1109/acsat63853.2024.10823799",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "In order to solve the problems of target unreachability, local minima trap and long path length in artificial potential field method, an improved UAV obstacle avoidance path planning algorithm based on traditional artificial potential field method is proposed. The relative distance is introduced into the repulsive potential field function to solve the target unreachability problem; the regulatory force is introduced into the traditional artificial potential field method to solve the local minima trap problem; and the detection factor is introduced into the traditional artificial potential field method to exclude the influence of ineffective repulsive force, so as to optimize the obstacle avoidance path of UAVs and reduce the length of the path. The final simulation results show that the improved algorithm effectively solves the problems of target inaccessibility, local minima traps, and long path length, and reduces the path length by 9%-15%. The algorithm effectively improves the obstacle avoidance efficiency compared with the traditional artificial potential field method.",
+        "source": "docling"
+    },
+    "keywords": {
+        "value": [
+            "unmanned aircraft",
+            "dynamic obstacle avoidance",
+            "path planning",
+            "artificial potential field",
+            "trajectory oscillation",
+            "target unreachable"
+        ],
+        "source": "docling"
+    },
+    "journal": {
+        "value": "2024 International Conference on Advanced Control Systems and Automation Technologies (ACSAT)",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "IEEE",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2024,
+            "month": 11,
+            "day": 15,
+            "source_field": "published-print"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": null,
+        "source": null
+    },
+    "issue": {
+        "value": null,
+        "source": null
+    },
+    "pages": {
+        "value": "255-258",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 10,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}

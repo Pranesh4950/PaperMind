@@ -1,0 +1,68 @@
+{
+    "document_id": "paper_012_uav_dynamic_path_planning_based_on_obstacle_position_prediction_in_an_unknown_environment",
+    "title": {
+        "value": "UAV Dynamic Path Planning Based on Obstacle Position Prediction in an Unknown Environment",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Jianxin Feng",
+            "Jingze Zhang",
+            "Geng Zhang",
+            "Shuang Xie",
+            "Yuanming Ding",
+            "Zhiguo Liu"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.1109/access.2021.3128295",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "The application of unmanned aerial vehicle (UAV) has been increasingly popular for its advantages such as convenience and mobility. Thus, its application scenarios have been more and more complex. The UAV must avoid not only stationary obstacles but also dynamic obstacles. Typical UAV path planning algorithms perform well in avoiding static obstacles but poor in dynamic ones. A new dynamic path planning algorithm based on obstacles' position prediction and modified artificial potential field - HOAP is proposed in this paper. The Markov prediction model is employed to predict the obstacles' future position with an obstacle grid map. And to resolve the local minima of the typical APF algorithm, a new virtual obstacle method is put forward. What's more, the attractive force gain coefficient gradient increase method is proposed to solve local oscillation. Simulation results show that the UAV can finally fly a safer path with high accuracy in an unknown environment with static or dynamic obstacles, and avoid local minima or solve local oscillation at the same time.",
+        "source": "docling"
+    },
+    "keywords": {
+        "value": [
+            "Artificial potential field",
+            "Markov chain",
+            "UAV path planning"
+        ],
+        "source": "docling"
+    },
+    "journal": {
+        "value": "IEEE Access",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "Institute of Electrical and Electronics Engineers (IEEE)",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2021,
+            "month": null,
+            "day": null,
+            "source_field": "published-print"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": "9",
+        "source": "crossref"
+    },
+    "issue": {
+        "value": null,
+        "source": null
+    },
+    "pages": {
+        "value": "154679-154691",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 30,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}

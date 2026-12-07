@@ -1,0 +1,65 @@
+{
+    "document_id": "paper_005_3d_uav_trajectory_planning_with_obstacle_avoidance_for_uav_enabled_time_constrained_data_c",
+    "title": {
+        "value": "3D UAV Trajectory Planning With Obstacle Avoidance for UAV-Enabled Time-Constrained Data Collection Systems",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Jun Zheng",
+            "Kai Liu"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.1109/tvt.2024.3419842",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "This paper investigates the three-dimensional (3D) unmanned aerial vehicle (UAV) trajectory-planning problem in a UAV-enabled data collection (DC) system, in which a UAV executes a mission to collect time-constrained data in a geographical area with spatial obstacles. For such a UAV trajectory-planning problem, how to timely collect data, avoid collisions with spatial obstacles, and complete DC with limited UAV onboard energy is a big challenge. To address this challenge, the investigated problem is formulated as an optimization problem aiming to minimize the UAV's total mission completion time subject to the time constraint of collected data, the avoidance of spatial obstacles, and the energy constraint of the UAV. To solve the formulated problem, the problem is decomposed into a visiting sequence optimization sub-problem, and a hovering position and flying path optimization sub-problem. Correspondingly, a genetic algorithm (GA) based algorithm, and a successive convex approximation (SCA) based algorithm are proposed to solve the sub-problems, respectively. Based on the two algorithms, a 3D trajectory optimization algorithm is further proposed to solve the main problem. Simulation results show that the UAV's trajectory planned with the proposed algorithm can effectively reduce the UAV's total mission completion time.",
+        "source": "docling"
+    },
+    "keywords": {
+        "value": [
+            "UAV",
+            "data collection",
+            "obstacle avoidance",
+            "3D trajectory planning"
+        ],
+        "source": "docling"
+    },
+    "journal": {
+        "value": "IEEE Transactions on Vehicular Technology",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "Institute of Electrical and Electronics Engineers (IEEE)",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2025,
+            "month": 1,
+            "day": null,
+            "source_field": "published-print"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": "74",
+        "source": "crossref"
+    },
+    "issue": {
+        "value": "1",
+        "source": "crossref"
+    },
+    "pages": {
+        "value": "1460-1474",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 24,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}

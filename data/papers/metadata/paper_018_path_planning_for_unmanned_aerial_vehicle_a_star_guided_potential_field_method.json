@@ -1,0 +1,65 @@
+{
+    "document_id": "paper_018_path_planning_for_unmanned_aerial_vehicle_a_star_guided_potential_field_method",
+    "title": {
+        "value": "Path Planning for Unmanned Aerial Vehicle: A-Star-Guided Potential Field Method",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Jaewan Choi",
+            "Younghoon Choi"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.3390/drones9080545",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "The utilization of Unmanned Aerial Vehicles (UAVs) in missions such as reconnaissance and surveillance has grown rapidly, underscoring the need for efficient path planning algorithms that ensure both optimality and collision avoidance. The A-star algorithm is widely used for global path planning due to its ability to generate optimal routes; however, its high computational cost makes it unsuitable for real-time applications, particularly in unknown or dynamic environments. For local path planning, the Artificial Potential Field (APF) algorithm enables real-time navigation by attracting the UAV toward the target while repelling it from obstacles. Despite its efficiency, APF suffers from local minima and limited performance in dynamic settings. To address these challenges, this paper proposes the A-star-Guided Potential Field (AGPF) algorithm, which integrates the strengths of A-star and APF to achieve robust performance in both global and local path planning. The AGPF algorithm was validated through simulations conducted in the Robot Operating System (ROS) environment. Simulation results demonstrate that AGPF produces smoother and more optimal paths than A-star, while avoiding the local minima issues inherent in APF. Furthermore, AGPF effectively handles moving and previously unknown obstacles by generating real-time avoidance trajectories, demonstrating strong adaptability in dynamic and uncertain environments.",
+        "source": "crossref"
+    },
+    "keywords": {
+        "value": [
+            "path planning",
+            "A-star",
+            "Artificial Potential Field",
+            "A-star-Guided Potential Field"
+        ],
+        "source": "docling"
+    },
+    "journal": {
+        "value": "Drones",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "MDPI AG",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2025,
+            "month": 8,
+            "day": 1,
+            "source_field": "published-online"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": "9",
+        "source": "crossref"
+    },
+    "issue": {
+        "value": "8",
+        "source": "crossref"
+    },
+    "pages": {
+        "value": "545",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 37,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}

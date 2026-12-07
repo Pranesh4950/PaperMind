@@ -1,0 +1,10 @@
+{
+    "total_papers": 20,
+    "successful": 20,
+    "failed": 0,
+    "crossref_status_breakdown": {
+        "success": 18,
+        "timeout": 2
+    },
+    "failed_files": []
+}

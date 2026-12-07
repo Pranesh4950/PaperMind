@@ -1,0 +1,68 @@
+{
+    "document_id": "paper_014_real_time_local_obstacle_avoidance_and_trajectory_tracking_control_of_quadrotor_uavs_with",
+    "title": {
+        "value": "Real-Time Local Obstacle Avoidance and Trajectory Tracking Control of Quadrotor UAVs With Suspended Payload in Complex Environments",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Ziyou Zhang",
+            "Dong Zhang",
+            "Dezhi Kong",
+            "Yanqian Wang"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.1109/access.2023.3344578",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "Compared with traditional vehicle transportation methods, unmanned aerial vehicles (UAVs) have many advantages in transporting cargo because they are not limited by factors such as road traffic. To address practical applications, this paper presents a local obstacle avoidance control scheme for the quadrotor with suspended payload, which is suitable for complex environments with dense obstacles and external disturbances. Firstly, the overall dynamic model of the quadrotor-payload system is established using Euler-Lagrange equations. Secondly, considering the envelope circle radius switching problem caused by changes in the amplitude of the swing angles of the payload, an obstacle avoidance constraint of the quadrotor-payload system is presented, and an R-function is introduced to improve the traditional artificial potential field method, so as to achieve a less conservative obstacle avoidance. Thirdly, a cascade control scheme based on sliding mode algorithm is designed for the quadrotor-payload system trajectory tracking under external disturbances. Moreover, to avoid payload oscillations during flight, a feed-forward controller is designed to suppress the swing of the payload. Finally, simulation results verify the effectiveness and superiority of the proposed local obstacle avoidance strategy and control scheme.",
+        "source": "docling"
+    },
+    "keywords": {
+        "value": [
+            "Artificial potential field",
+            "feed-forward control",
+            "obstacle avoidance",
+            "quadrotor-payload system",
+            "sliding mode control"
+        ],
+        "source": "docling"
+    },
+    "journal": {
+        "value": "IEEE Access",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "Institute of Electrical and Electronics Engineers (IEEE)",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2023,
+            "month": null,
+            "day": null,
+            "source_field": "published-print"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": "11",
+        "source": "crossref"
+    },
+    "issue": {
+        "value": null,
+        "source": null
+    },
+    "pages": {
+        "value": "144017-144029",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 37,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}

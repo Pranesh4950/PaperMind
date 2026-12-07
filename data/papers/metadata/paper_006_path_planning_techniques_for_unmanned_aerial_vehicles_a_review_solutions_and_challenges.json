@@ -1,0 +1,62 @@
+{
+    "document_id": "paper_006_path_planning_techniques_for_unmanned_aerial_vehicles_a_review_solutions_and_challenges",
+    "title": {
+        "value": "Path planning techniques for unmanned aerial vehicles: A review, solutions, and challenges",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Shubhani Aggarwal",
+            "Neeraj Kumar"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.1016/j.comcom.2019.10.014",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "Path planning is one of the most important problems to be explored in unmanned aerial vehicles (UAVs) for finding an optimal path between source and destination. Although, in literature, a lot of research proposals exist on the path planning problems of UAVs but still issues of target location and identification persist keeping in view of the high mobility of UAVs. To solve these issues in UAVs path planning, optimal decisions need to be taken for various mission-critical operations performed by UAVs. These decisions require a map or graph of the mission environment so that UAVs are aware of their locations with respect to the map or graph. Keeping focus on the aforementioned points, this paper analyzes various UAVs path planning techniques used over the past many years. The aim of path planning techniques is not only to find an optimal and shortest path but also to provide the collision-free environment to the UAVs. It is important to have path planning techniques to compute a safe path in the shortest possible time to the final destination. In this paper, various path planning techniques for UAVs are classified into three broad categories, i.e., representative techniques, cooperative techniques, and non-cooperative techniques. With these techniques, coverage and connectivity of the UAVs network communication are discussed and analyzed. Based on each category of UAVs path planning, a critical analysis of the existing proposals has also been done. For better understanding, various comparison tables using parameters such as-path length, optimality, completeness, cost-efficiency, time efficiency, energyefficiency, robustness and collision avoidance are also included in the text. In addition, a number of open research problems based on UAVs path planning and UAVs network communication are explored to provide deep insights to the readers.",
+        "source": "docling"
+    },
+    "keywords": {
+        "value": [
+            "Unmanned aerial vehicles (UAVs) communications Path planning techniques Space-air-ground integrated networks Coverage and connectivity Security"
+        ],
+        "source": "docling"
+    },
+    "journal": {
+        "value": "Computer Communications",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "Elsevier BV",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2020,
+            "month": 1,
+            "day": null,
+            "source_field": "published-print"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": "149",
+        "source": "crossref"
+    },
+    "issue": {
+        "value": null,
+        "source": null
+    },
+    "pages": {
+        "value": "270-299",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 290,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}

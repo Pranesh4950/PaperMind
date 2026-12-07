@@ -1,0 +1,674 @@
+{
+    "summary": {
+        "total_papers": 21,
+        "field_status_counts": {
+            "title": {
+                "valid": 20
+            },
+            "authors": {
+                "valid": 18,
+                "missing": 2
+            },
+            "doi": {
+                "valid": 20
+            },
+            "abstract": {
+                "needs_recovery": 12,
+                "valid": 8
+            },
+            "keywords": {
+                "needs_recovery": 16,
+                "not_provided": 4
+            }
+        }
+    },
+    "papers": [
+        {
+            "document_id": "metadata_report",
+            "metadata_file": "metadata_report.json",
+            "docling_file": "metadata_report.json",
+            "fields": {},
+            "error": "Corresponding Docling file not found"
+        },
+        {
+            "document_id": "paper_001_simplified_unstructured_mesh_based_uav_path_planning_method_using_octree_overlap_detection",
+            "metadata_file": "paper_001_simplified_unstructured_mesh_based_uav_path_planning_method_using_octree_overlap_detection.json",
+            "docling_file": "paper_001_simplified_unstructured_mesh_based_uav_path_planning_method_using_octree_overlap_detection.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "needs_recovery",
+                    "reason": "Abstract heading/prefix found",
+                    "source": null
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_002_computationally_efficient_obstacle_avoidance_trajectory_planner_for_uavs_based_on_heuristi",
+            "metadata_file": "paper_002_computationally_efficient_obstacle_avoidance_trajectory_planner_for_uavs_based_on_heuristi.json",
+            "docling_file": "paper_002_computationally_efficient_obstacle_avoidance_trajectory_planner_for_uavs_based_on_heuristi.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "needs_recovery",
+                    "reason": "Abstract heading/prefix found",
+                    "source": null
+                },
+                "keywords": {
+                    "status": "not_provided",
+                    "reason": "No keywords found; absence manually verified",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_003_obstacle_avoidance_of_a_uav_using_fast_monocular_depth_estimation_for_a_wide_stereo_camera",
+            "metadata_file": "paper_003_obstacle_avoidance_of_a_uav_using_fast_monocular_depth_estimation_for_a_wide_stereo_camera.json",
+            "docling_file": "paper_003_obstacle_avoidance_of_a_uav_using_fast_monocular_depth_estimation_for_a_wide_stereo_camera.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "needs_recovery",
+                    "reason": "Abstract heading/prefix found",
+                    "source": null
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_004_uav_obstacle_avoidance_path_planning_based_on_improved_artificial_potential_field_method",
+            "metadata_file": "paper_004_uav_obstacle_avoidance_path_planning_based_on_improved_artificial_potential_field_method.json",
+            "docling_file": "paper_004_uav_obstacle_avoidance_path_planning_based_on_improved_artificial_potential_field_method.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "needs_recovery",
+                    "reason": "Abstract heading/prefix found",
+                    "source": null
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_005_3d_uav_trajectory_planning_with_obstacle_avoidance_for_uav_enabled_time_constrained_data_c",
+            "metadata_file": "paper_005_3d_uav_trajectory_planning_with_obstacle_avoidance_for_uav_enabled_time_constrained_data_c.json",
+            "docling_file": "paper_005_3d_uav_trajectory_planning_with_obstacle_avoidance_for_uav_enabled_time_constrained_data_c.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "needs_recovery",
+                    "reason": "Abstract heading/prefix found",
+                    "source": null
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_006_path_planning_techniques_for_unmanned_aerial_vehicles_a_review_solutions_and_challenges",
+            "metadata_file": "paper_006_path_planning_techniques_for_unmanned_aerial_vehicles_a_review_solutions_and_challenges.json",
+            "docling_file": "paper_006_path_planning_techniques_for_unmanned_aerial_vehicles_a_review_solutions_and_challenges.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "needs_recovery",
+                    "reason": "Explicit abstract heading found",
+                    "source": null
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_007_survey_of_uav_motion_planning",
+            "metadata_file": "paper_007_survey_of_uav_motion_planning.json",
+            "docling_file": "paper_007_survey_of_uav_motion_planning.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "valid",
+                    "reason": "Abstract value is present",
+                    "source": "crossref"
+                },
+                "keywords": {
+                    "status": "not_provided",
+                    "reason": "No keywords found; absence manually verified",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_008_path_planning_for_autonomous_drones_challenges_and_future_directions",
+            "metadata_file": "paper_008_path_planning_for_autonomous_drones_challenges_and_future_directions.json",
+            "docling_file": "paper_008_path_planning_for_autonomous_drones_challenges_and_future_directions.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "docling"
+                },
+                "authors": {
+                    "status": "missing",
+                    "reason": "No author information found",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "docling"
+                },
+                "abstract": {
+                    "status": "needs_recovery",
+                    "reason": "Abstract heading/prefix found",
+                    "source": null
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_009_uav_path_planning_using_optimization_approaches_a_survey",
+            "metadata_file": "paper_009_uav_path_planning_using_optimization_approaches_a_survey.json",
+            "docling_file": "paper_009_uav_path_planning_using_optimization_approaches_a_survey.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "docling"
+                },
+                "authors": {
+                    "status": "missing",
+                    "reason": "No author information found",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "docling"
+                },
+                "abstract": {
+                    "status": "valid",
+                    "reason": "Abstract value is present",
+                    "source": "docling"
+                },
+                "keywords": {
+                    "status": "not_provided",
+                    "reason": "No keywords found; absence manually verified",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_010_uav_path_planning_based_on_improved_a_and_dwa_algorithms",
+            "metadata_file": "paper_010_uav_path_planning_based_on_improved_a_and_dwa_algorithms.json",
+            "docling_file": "paper_010_uav_path_planning_based_on_improved_a_and_dwa_algorithms.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "valid",
+                    "reason": "Abstract value is present",
+                    "source": "crossref"
+                },
+                "keywords": {
+                    "status": "not_provided",
+                    "reason": "No keywords found; absence manually verified",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_011_ef_ttoa_development_of_a_uav_path_planner_and_obstacle_avoidance_control_framework_for_sta",
+            "metadata_file": "paper_011_ef_ttoa_development_of_a_uav_path_planner_and_obstacle_avoidance_control_framework_for_sta.json",
+            "docling_file": "paper_011_ef_ttoa_development_of_a_uav_path_planner_and_obstacle_avoidance_control_framework_for_sta.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "valid",
+                    "reason": "Abstract value is present",
+                    "source": "crossref"
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_012_uav_dynamic_path_planning_based_on_obstacle_position_prediction_in_an_unknown_environment",
+            "metadata_file": "paper_012_uav_dynamic_path_planning_based_on_obstacle_position_prediction_in_an_unknown_environment.json",
+            "docling_file": "paper_012_uav_dynamic_path_planning_based_on_obstacle_position_prediction_in_an_unknown_environment.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "needs_recovery",
+                    "reason": "Abstract heading/prefix found",
+                    "source": null
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_013_a_review_of_uav_path_planning_algorithms_and_obstacle_avoidance_methods_for_remote_sensing",
+            "metadata_file": "paper_013_a_review_of_uav_path_planning_algorithms_and_obstacle_avoidance_methods_for_remote_sensing.json",
+            "docling_file": "paper_013_a_review_of_uav_path_planning_algorithms_and_obstacle_avoidance_methods_for_remote_sensing.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "valid",
+                    "reason": "Abstract value is present",
+                    "source": "crossref"
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_014_real_time_local_obstacle_avoidance_and_trajectory_tracking_control_of_quadrotor_uavs_with",
+            "metadata_file": "paper_014_real_time_local_obstacle_avoidance_and_trajectory_tracking_control_of_quadrotor_uavs_with.json",
+            "docling_file": "paper_014_real_time_local_obstacle_avoidance_and_trajectory_tracking_control_of_quadrotor_uavs_with.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "needs_recovery",
+                    "reason": "Abstract heading/prefix found",
+                    "source": null
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_015_uav_formation_obstacle_avoidance_control_algorithm_based_on_improved_artificial_potential",
+            "metadata_file": "paper_015_uav_formation_obstacle_avoidance_control_algorithm_based_on_improved_artificial_potential.json",
+            "docling_file": "paper_015_uav_formation_obstacle_avoidance_control_algorithm_based_on_improved_artificial_potential.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "valid",
+                    "reason": "Abstract value is present",
+                    "source": "crossref"
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_016_collision_free_trajectory_following_with_augmented_artificial_potential_field_using_uavs",
+            "metadata_file": "paper_016_collision_free_trajectory_following_with_augmented_artificial_potential_field_using_uavs.json",
+            "docling_file": "paper_016_collision_free_trajectory_following_with_augmented_artificial_potential_field_using_uavs.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "needs_recovery",
+                    "reason": "Abstract heading/prefix found",
+                    "source": null
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_017_a_dynamic_artificial_potential_field_d_apf_uav_path_planning_technique_for_following_groun",
+            "metadata_file": "paper_017_a_dynamic_artificial_potential_field_d_apf_uav_path_planning_technique_for_following_groun.json",
+            "docling_file": "paper_017_a_dynamic_artificial_potential_field_d_apf_uav_path_planning_technique_for_following_groun.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "needs_recovery",
+                    "reason": "Abstract heading/prefix found",
+                    "source": null
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_018_path_planning_for_unmanned_aerial_vehicle_a_star_guided_potential_field_method",
+            "metadata_file": "paper_018_path_planning_for_unmanned_aerial_vehicle_a_star_guided_potential_field_method.json",
+            "docling_file": "paper_018_path_planning_for_unmanned_aerial_vehicle_a_star_guided_potential_field_method.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "valid",
+                    "reason": "Abstract value is present",
+                    "source": "crossref"
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_019_urban_low_altitude_uav_path_planning_by_fusing_an_enhanced_a_algorithm_with_an_adaptive_ar",
+            "metadata_file": "paper_019_urban_low_altitude_uav_path_planning_by_fusing_an_enhanced_a_algorithm_with_an_adaptive_ar.json",
+            "docling_file": "paper_019_urban_low_altitude_uav_path_planning_by_fusing_an_enhanced_a_algorithm_with_an_adaptive_ar.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "needs_recovery",
+                    "reason": "Possible unheaded abstract following title/author region",
+                    "source": null
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        },
+        {
+            "document_id": "paper_020_obstacle_avoidance_path_planning_for_unmanned_aerial_vehicle_in_workshops_based_on_paramet",
+            "metadata_file": "paper_020_obstacle_avoidance_path_planning_for_unmanned_aerial_vehicle_in_workshops_based_on_paramet.json",
+            "docling_file": "paper_020_obstacle_avoidance_path_planning_for_unmanned_aerial_vehicle_in_workshops_based_on_paramet.json",
+            "fields": {
+                "title": {
+                    "status": "valid",
+                    "reason": "Title value is present",
+                    "source": "crossref"
+                },
+                "authors": {
+                    "status": "valid",
+                    "reason": "Author information is present",
+                    "source": "crossref"
+                },
+                "doi": {
+                    "status": "valid",
+                    "reason": "DOI format is valid",
+                    "source": "crossref"
+                },
+                "abstract": {
+                    "status": "valid",
+                    "reason": "Abstract value is present",
+                    "source": "crossref"
+                },
+                "keywords": {
+                    "status": "needs_recovery",
+                    "reason": "Keyword heading or prefix found",
+                    "source": null
+                }
+            }
+        }
+    ]
+}

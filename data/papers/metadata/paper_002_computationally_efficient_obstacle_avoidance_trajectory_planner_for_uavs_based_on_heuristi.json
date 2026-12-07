@@ -1,0 +1,60 @@
+{
+    "document_id": "paper_002_computationally_efficient_obstacle_avoidance_trajectory_planner_for_uavs_based_on_heuristi",
+    "title": {
+        "value": "Computationally Efficient Obstacle Avoidance Trajectory Planner for UAVs Based on Heuristic Angular Search Method",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Han Chen",
+            "Peng Lu"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.1109/iros45743.2020.9340778",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "For accomplishing a variety of missions in challenging environments, the capability of navigating with full autonomy while avoiding unexpected obstacles is the most crucial requirement for UAVs in real applications. In this paper, we proposed such a computationally efficient obstacle avoidance trajectory planner that can be used in unknown cluttered environments. Because of the narrow view field of single depth camera on a UAV, the information of obstacles around is quite limited thus the shortest entire path is difficult to achieve. Therefore we focus on the time cost of the trajectory planner and safety rather than other factors. This planner is mainly composed of a point cloud processor, a waypoint publisher with Heuristic Angular Search(HAS) method and a motion planner with minimum acceleration optimization. Furthermore, we propose several techniques to enhance safety by making the possibility of finding a feasible trajectory as large as possible. The proposed approach is implemented to run onboard in real-time and is tested extensively in simulation and the average control output calculating time of iteration steps is less than 18 ms.",
+        "source": "docling"
+    },
+    "keywords": {
+        "value": null,
+        "source": null
+    },
+    "journal": {
+        "value": "2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "IEEE",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2020,
+            "month": 10,
+            "day": 24,
+            "source_field": "published-print"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": null,
+        "source": null
+    },
+    "issue": {
+        "value": null,
+        "source": null
+    },
+    "pages": {
+        "value": "5693-5699",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 22,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}

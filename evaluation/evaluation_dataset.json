@@ -1,0 +1,268 @@
+{
+  "dataset_name": "PaperMind UAV Retrieval Evaluation",
+  "version": "1.0",
+  "labeling_basis": "Initial graded relevance judgments based on supplied abstracts. Validate against full text before describing as final ground truth.",
+  "relevance_scale": {
+    "0": "Not relevant (not listed)",
+    "1": "Partially relevant / indirect",
+    "2": "Relevant / substantial supporting information",
+    "3": "Highly relevant / directly addresses the question"
+  },
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "What improvements to the artificial potential field method help overcome local minima and target unreachability in UAV path planning?",
+      "relevant_papers": {
+        "paper_004": 3,
+        "paper_012": 3,
+        "paper_016": 3,
+        "paper_014": 2,
+        "paper_018": 2,
+        "paper_019": 2,
+        "paper_020": 2,
+        "paper_015": 1,
+        "paper_017": 1
+      }
+    },
+    {
+      "id": "Q02",
+      "question": "How can A* be combined with artificial potential fields for global path planning and local obstacle avoidance?",
+      "relevant_papers": {
+        "paper_018": 3,
+        "paper_019": 3,
+        "paper_020": 3,
+        "paper_001": 1,
+        "paper_010": 1
+      }
+    },
+    {
+      "id": "Q03",
+      "question": "Which UAV path-planning methods predict the future positions of moving obstacles before avoiding them?",
+      "relevant_papers": {
+        "paper_012": 3,
+        "paper_011": 2,
+        "paper_017": 2,
+        "paper_015": 1,
+        "paper_018": 1
+      }
+    },
+    {
+      "id": "Q04",
+      "question": "How are depth cameras and point clouds used for UAV obstacle detection and avoidance in unknown environments?",
+      "relevant_papers": {
+        "paper_002": 3,
+        "paper_003": 3,
+        "paper_011": 3,
+        "paper_016": 2
+      }
+    },
+    {
+      "id": "Q05",
+      "question": "Which UAV obstacle-avoidance planners are designed for real-time operation with low computational cost?",
+      "relevant_papers": {
+        "paper_002": 3,
+        "paper_011": 3,
+        "paper_003": 2,
+        "paper_010": 2,
+        "paper_019": 2
+      }
+    },
+    {
+      "id": "Q06",
+      "question": "How does the Dynamic Window Approach work with A* for UAV global and local path planning?",
+      "relevant_papers": {
+        "paper_010": 3,
+        "paper_007": 1,
+        "paper_009": 1
+      }
+    },
+    {
+      "id": "Q07",
+      "question": "What techniques generate collision-free three-dimensional UAV paths in complex or unstructured environments?",
+      "relevant_papers": {
+        "paper_001": 3,
+        "paper_005": 3,
+        "paper_014": 2,
+        "paper_019": 2,
+        "paper_020": 2
+      }
+    },
+    {
+      "id": "Q08",
+      "question": "How can UAV path planning account for energy limits and mission completion time during data collection?",
+      "relevant_papers": {
+        "paper_005": 3,
+        "paper_009": 1,
+        "paper_006": 1
+      }
+    },
+    {
+      "id": "Q09",
+      "question": "What methods improve UAV path smoothness and reduce unnecessary turns or inflection points?",
+      "relevant_papers": {
+        "paper_001": 3,
+        "paper_019": 3,
+        "paper_010": 2,
+        "paper_018": 2,
+        "paper_020": 2
+      }
+    },
+    {
+      "id": "Q10",
+      "question": "How can artificial potential fields be adapted for UAVs following moving ground targets?",
+      "relevant_papers": {
+        "paper_017": 3,
+        "paper_012": 1
+      }
+    },
+    {
+      "id": "Q11",
+      "question": "How do UAVs coordinate obstacle avoidance while maintaining formation and consensus among multiple vehicles?",
+      "relevant_papers": {
+        "paper_015": 3,
+        "paper_013": 2,
+        "paper_006": 1
+      }
+    },
+    {
+      "id": "Q12",
+      "question": "What approaches are used for obstacle avoidance when a quadrotor carries a suspended payload?",
+      "relevant_papers": {
+        "paper_014": 3
+      }
+    },
+    {
+      "id": "Q13",
+      "question": "How can an augmented artificial potential field correct a planned UAV trajectory while avoiding obstacles?",
+      "relevant_papers": {
+        "paper_016": 3,
+        "paper_004": 2,
+        "paper_014": 2,
+        "paper_018": 1
+      }
+    },
+    {
+      "id": "Q14",
+      "question": "What are the main categories of UAV path-planning algorithms and how are their strengths and limitations compared?",
+      "relevant_papers": {
+        "paper_006": 3,
+        "paper_007": 3,
+        "paper_008": 3,
+        "paper_009": 3,
+        "paper_013": 3
+      }
+    },
+    {
+      "id": "Q15",
+      "question": "How is obstacle avoidance handled for both static and moving obstacles using depth sensing and control?",
+      "relevant_papers": {
+        "paper_011": 3,
+        "paper_012": 2,
+        "paper_015": 2,
+        "paper_017": 2,
+        "paper_001": 1
+      }
+    },
+    {
+      "id": "Q16",
+      "question": "How can a UAV use monocular depth estimation and stereo camera information to detect three-dimensional obstacles?",
+      "relevant_papers": {
+        "paper_003": 3,
+        "paper_002": 1,
+        "paper_011": 1
+      }
+    },
+    {
+      "id": "Q17",
+      "question": "What optimization methods plan UAV trajectories while satisfying obstacle, energy, or mission constraints?",
+      "relevant_papers": {
+        "paper_005": 3,
+        "paper_002": 2,
+        "paper_009": 2,
+        "paper_007": 1
+      }
+    },
+    {
+      "id": "Q18",
+      "question": "How can UAV path planning work in unknown environments with previously unseen obstacles?",
+      "relevant_papers": {
+        "paper_002": 3,
+        "paper_011": 3,
+        "paper_012": 3,
+        "paper_016": 3,
+        "paper_018": 2
+      }
+    },
+    {
+      "id": "Q19",
+      "question": "What methods improve UAV navigation in dense urban environments with three-dimensional obstacles?",
+      "relevant_papers": {
+        "paper_019": 3,
+        "paper_001": 2,
+        "paper_005": 2,
+        "paper_008": 1
+      }
+    },
+    {
+      "id": "Q20",
+      "question": "How can artificial potential field parameters be optimized to improve UAV path planning in workshop environments?",
+      "relevant_papers": {
+        "paper_020": 3,
+        "paper_004": 2,
+        "paper_019": 1
+      }
+    },
+    {
+      "id": "Q21",
+      "question": "How can UAV navigation avoid local oscillations and local-minimum problems in artificial-potential-field methods?",
+      "relevant_papers": {
+        "paper_004": 3,
+        "paper_012": 3,
+        "paper_016": 3,
+        "paper_018": 2,
+        "paper_014": 1
+      }
+    },
+    {
+      "id": "Q22",
+      "question": "What role does trajectory tracking and model predictive control play in safe UAV obstacle avoidance?",
+      "relevant_papers": {
+        "paper_016": 3,
+        "paper_014": 3,
+        "paper_011": 2
+      }
+    },
+    {
+      "id": "Q23",
+      "question": "How are UAV paths planned in irregular or unstructured terrain using mesh or octree representations?",
+      "relevant_papers": {
+        "paper_001": 3,
+        "paper_006": 1,
+        "paper_008": 1
+      }
+    },
+    {
+      "id": "Q24",
+      "question": "Which approaches combine global path finding with local trajectory optimization in UAV motion planning?",
+      "relevant_papers": {
+        "paper_007": 3,
+        "paper_010": 3,
+        "paper_018": 3,
+        "paper_019": 3,
+        "paper_020": 2,
+        "paper_002": 2
+      }
+    },
+    {
+      "id": "Q25",
+      "question": "What research challenges and future directions remain for autonomous UAV path planning and obstacle avoidance?",
+      "relevant_papers": {
+        "paper_006": 3,
+        "paper_007": 3,
+        "paper_008": 3,
+        "paper_009": 3,
+        "paper_013": 3
+      }
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+    "document_id": "paper_020_obstacle_avoidance_path_planning_for_unmanned_aerial_vehicle_in_workshops_based_on_paramet",
+    "title": {
+        "value": "Obstacle Avoidance Path Planning for Unmanned Aerial Vehicle in Workshops Based on Parameter-Optimized Artificial Potential Field A* Algorithm",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Xiaoling Meng",
+            "Zhikang Zhang",
+            "Xijing Zhu",
+            "Jing Zhao",
+            "Xiao Wu",
+            "Xiaoqiang Zhang",
+            "Jing Yang"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.3390/machines13100967",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "As the intelligent transformation of manufacturing accelerates, Unmanned Aerial Vehicles are increasingly being deployed for workshop operations, making efficient obstacle avoidance path planning a critical requirement. This paper introduces a parameter-optimized path planning method for the Unmanned Aerial Vehicle, termed the Artificial Potential Field A* algorithm, which enhances the standard A* approach through the integration of an artificial potential field and a variable step size strategy. The variable step size mechanism allows dynamic adjustment of the search step size, while potential field values from the artificial potential field are embedded into the cost function to improve planning accuracy. Key parameters of the hybrid algorithm are subsequently optimized using response surface methodology, with a regression model built to analyze parameter interactions and determine the optimal configuration. Simulation results across multiple performance indicators confirm that the proposed Artificial Potential Field A* algorithm delivers superior outcomes in path length, attitude angle variation, and flight altitude stability. This approach provides an effective solution for enhancing Unmanned Aerial Vehicle operational efficiency in production workshops.",
+        "source": "crossref"
+    },
+    "keywords": {
+        "value": [
+            "unmanned aerial vehicle path planning",
+            "artificial potential field A* algorithm",
+            "parameter optimization",
+            "regression prediction model",
+            "obstacle avoidance path"
+        ],
+        "source": "docling"
+    },
+    "journal": {
+        "value": "Machines",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "MDPI AG",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2025,
+            "month": 10,
+            "day": 20,
+            "source_field": "published-online"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": "13",
+        "source": "crossref"
+    },
+    "issue": {
+        "value": "10",
+        "source": "crossref"
+    },
+    "pages": {
+        "value": "967",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 35,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}

@@ -1,0 +1,64 @@
+{
+    "document_id": "paper_010_uav_path_planning_based_on_improved_a_and_dwa_algorithms",
+    "title": {
+        "value": "UAV Path Planning Based on Improved A ∗ and DWA Algorithms",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Xiong Bai",
+            "Haikun Jiang",
+            "Junjie Cui",
+            "Kuan Lu",
+            "Pengyun Chen",
+            "Ming Zhang"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.1155/2021/4511252",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "This work proposes a path planning algorithm based on A ∗ and DWA to achieve global path optimization while satisfying security and speed requirements for unmanned aerial vehicles (UAV). The algorithm first preprocesses the map for irregular obstacles encountered by a UAV in flight, including grid preprocessing for arc-shaped obstacles and convex preprocessing for concave obstacles. Further, the standard A ∗ algorithm is improved based on UAV’s flight environment information and motion constraints. Further, the DWA algorithm’s limitations regarding local optimization and long planning time are mitigated by adaptively adjusting the evaluation function according to the UAV’s safety threshold, obstacles, and environment information. As a result, the global optimal path evaluation subfunction is constructed. Finally, the key points of the global path are selected as the subtarget points of the local path planning. Under the premise of the optimal path, the UAV real-time path’s efficiency and safety are effectively improved. The experimental results demonstrate that the path planning based on improved A ∗ and DWA algorithms shortens the path length, reduces the planning time, improves the UAV path smoothness, and enhances the safety of UAV path obstacle avoidance.",
+        "source": "crossref"
+    },
+    "keywords": {
+        "value": null,
+        "source": null
+    },
+    "journal": {
+        "value": "International Journal of Aerospace Engineering",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "Wiley",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2021,
+            "month": 9,
+            "day": 15,
+            "source_field": "published-print"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": "2021",
+        "source": "crossref"
+    },
+    "issue": {
+        "value": null,
+        "source": null
+    },
+    "pages": {
+        "value": "1-12",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 24,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}

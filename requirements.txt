@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+python-dotenv
+docling
+faiss-cpu
+numpy
+sentence-transformers
+rank-bm25
+google-genai
+pymupdf
+requests

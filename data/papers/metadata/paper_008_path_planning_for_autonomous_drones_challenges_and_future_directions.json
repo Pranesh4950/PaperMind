@@ -1,0 +1,64 @@
+{
+    "document_id": "paper_008_path_planning_for_autonomous_drones_challenges_and_future_directions",
+    "title": {
+        "value": "Path Planning for Autonomous Drones: Challenges and Future Directions",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Gopi Gugan",
+            "Anwar Haque"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.3390/drones7030169",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "Unmanned aerial vehicles (UAV), or drones, have gained a lot of popularity over the last decade. The use of autonomous drones appears to be a viable and low-cost solution to problems in many applications. Path planning capabilities are essential for autonomous control systems. An autonomous drone must be able to rapidly compute feasible and energy-efficient paths to avoid collisions. In this study, we review two key aspects of path planning: environmental representation and path generation techniques. Common path planning techniques are analyzed, and their key limitations are highlighted. Finally, we review thirty-five highly cited publications to identify current trends in drone path planning research. We then use these results to identify factors that need to be addressed in future studies in order to develop a practical path planner for autonomous drones.",
+        "source": "crossref"
+    },
+    "keywords": {
+        "value": [
+            "unmanned aerial vehicles (UAV)",
+            "autonomous drones",
+            "flight path planning"
+        ],
+        "source": "docling"
+    },
+    "journal": {
+        "value": "Drones",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "MDPI AG",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2023,
+            "month": 2,
+            "day": 28,
+            "source_field": "published-online"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": "7",
+        "source": "crossref"
+    },
+    "issue": {
+        "value": "3",
+        "source": "crossref"
+    },
+    "pages": {
+        "value": "169",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 100,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}

@@ -1,0 +1,68 @@
+{
+    "document_id": "paper_016_collision_free_trajectory_following_with_augmented_artificial_potential_field_using_uavs",
+    "title": {
+        "value": "Collision-Free Trajectory Following With Augmented Artificial Potential Field Using UAVs",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Jurica Goricanec",
+            "Ana Milas",
+            "Lovro Markovic",
+            "Stjepan Bogdan"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.1109/access.2023.3303109",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "In this paper we address the problem of trajectory following in an unknown environment with an unmanned aerial vehicle (UAV). The main goal is to safely follow the planned trajectory by avoiding obstacles. The proposed approach is suitable for aerial vehicles equipped with 2D or 3D sensors, such as LiDARs. We present a novel algorithm based on the conventional Artificial Potential Field (APF) called Augmented Artificial Potential Field (AAPF) that corrects the planned path to avoid obstacles. Our proposed algorithm uses a combination of two attractive forces and both normal and rotational repulsive forces to avoid obstacles and handle local minima problems. The smooth trajectory following achieved with the MPC tracker allows us to quickly change and re-plan the UAV path. Comparative simulation experiments have shown that our approach solves local minima problems in trajectory following and generates more efficient paths to avoid potential collisions with static obstacles compared to our previously developed algorithm for obstacle avoidance. The laboratory experimental evaluation results indicate that the algorithm can be deployed on a real UAV with limited computational power and real-time processing requirements.",
+        "source": "docling"
+    },
+    "keywords": {
+        "value": [
+            "Artificial potential fields",
+            "obstacle avoidance",
+            "UAV",
+            "trajectory following",
+            "path planning"
+        ],
+        "source": "docling"
+    },
+    "journal": {
+        "value": "IEEE Access",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "Institute of Electrical and Electronics Engineers (IEEE)",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2023,
+            "month": null,
+            "day": null,
+            "source_field": "published-print"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": "11",
+        "source": "crossref"
+    },
+    "issue": {
+        "value": null,
+        "source": null
+    },
+    "pages": {
+        "value": "83492-83506",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 41,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}

@@ -1,0 +1,67 @@
+{
+    "document_id": "paper_001_simplified_unstructured_mesh_based_uav_path_planning_method_using_octree_overlap_detection",
+    "title": {
+        "value": "Simplified Unstructured-Mesh Based UAV Path Planning Method Using Octree Overlap Detection",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Wenna Wang",
+            "Huaming Qian",
+            "Shuai Feng"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.1109/tiv.2024.3367771",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "Unmanned aerial vehicle (UAV) path planning has a wide range of applications, and it constitutes a key element of autonomous aerial navigation. The intricate arrangement and irregular nature of unstructured spaces can cause a significant computational burden on UAV path planning. This paper proposes a three-dimensional (3D) A∗ algorithm of UAV path planning incorporating octree overlap detection and real-time avoidance strategies based on simplified unstructured mesh. A mesh simplification method of feature-extraction based quadratic error metrics (QEM) is proposed to reduce the constructing time of the navigation space octree, combined with a novel constructed process of unstructured terrain. Furthermore, the cost function of the 3D A∗ algorithm is optimized to solve the problem of unstructured environments with many path inflection points and high path cost. The resulting paths are combined with Catmull-Rom spline curves to smooth the path through the initial positioning points. An obstacle avoidance strategy is proposed in conjunction with unstructured terrain, where the speed is planned by a spherical linear interpolation method to achieve dynamic obstacle avoidance. Simulation results demonstrate that the proposed method reduces the flight path cost and the number of inflection points, and achieves dynamic obstacle avoidance in real time.",
+        "source": "docling"
+    },
+    "keywords": {
+        "value": [
+            "Mesh simplification",
+            "octree",
+            "the 3D A∗ algorithm",
+            "UAV path planning",
+            "unstructured space"
+        ],
+        "source": "docling"
+    },
+    "journal": {
+        "value": "IEEE Transactions on Intelligent Vehicles",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "Institute of Electrical and Electronics Engineers (IEEE)",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2024,
+            "month": 10,
+            "day": null,
+            "source_field": "published-print"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": "9",
+        "source": "crossref"
+    },
+    "issue": {
+        "value": "10",
+        "source": "crossref"
+    },
+    "pages": {
+        "value": "6394-6406",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 39,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}

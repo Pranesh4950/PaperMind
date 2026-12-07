@@ -1,0 +1,59 @@
+{
+    "document_id": "paper_009_uav_path_planning_using_optimization_approaches_a_survey",
+    "title": {
+        "value": "UAV Path Planning Using Optimization Approaches: A Survey",
+        "source": "docling"
+    },
+    "authors": {
+        "value": [
+            "Amylia Ait Saadi",
+            "Assia Soukane",
+            "Yassine Meraihi",
+            "Asma Benmessaoud Gabis",
+            "Seyedali Mirjalili",
+            "Amar Ramdane-Cherif"
+        ],
+        "source": "ollama"
+    },
+    "doi": {
+        "value": "10.1007/s11831-022-09742-7",
+        "source": "docling"
+    },
+    "abstract": {
+        "value": "Path planning is one of the most important steps in the navigation and control of Unmanned Aerial Vehicles (UAVs). It ensures an optimal and collision-free path between two locations from a starting point (source) to a destination one (target) for autonomous UAVs while meeting requirements related to UAV characteristics and the serving area. In this paper, we present an overview of UAV path planning approaches classified into five main categories including classical methods, heuristics, meta-heuristics, machine learning, and hybrid algorithms. For each category, a critical analysis is given based on targeted objectives, considered constraints, and environments. In the end, we suggest some highlights and future research directions for UAV path planning.",
+        "source": "docling"
+    },
+    "keywords": {
+        "value": null,
+        "source": null
+    },
+    "journal": {
+        "value": null,
+        "source": null
+    },
+    "publisher": {
+        "value": null,
+        "source": null
+    },
+    "publication_date": {
+        "value": null,
+        "source": null
+    },
+    "volume": {
+        "value": null,
+        "source": null
+    },
+    "issue": {
+        "value": null,
+        "source": null
+    },
+    "pages": {
+        "value": null,
+        "source": null
+    },
+    "reference_count": {
+        "value": null,
+        "source": null
+    },
+    "crossref_status": "timeout"
+}

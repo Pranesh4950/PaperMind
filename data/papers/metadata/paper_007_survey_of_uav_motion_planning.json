@@ -1,0 +1,63 @@
+{
+    "document_id": "paper_007_survey_of_uav_motion_planning",
+    "title": {
+        "value": "Survey of UAV motion planning",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Lun Quan",
+            "Luxin Han",
+            "Boyu Zhou",
+            "Shaojie Shen",
+            "Fei Gao"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.1049/iet-csr.2020.0004",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "Motion planning is a vital module for unmanned aerial vehicles (UAVs), especially in scenarios of autonomous navigation and operation. This survey delivers some recent state‐of‐the‐art UAV motion planning algorithms and related applications. The logic flow of this survey is divided as the path finding, which is the front‐end of most motion planning systems, and the trajectory optimisation, which usually serves as the back‐end. Motivation, methodology, problem formulation and derivation are given in this survey, in detail. Finally, a section about real‐world applications is given, where roles and effectiveness of most popular motion planning methods are revealed.",
+        "source": "crossref"
+    },
+    "keywords": {
+        "value": null,
+        "source": null
+    },
+    "journal": {
+        "value": "IET Cyber-Systems and Robotics",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "Institution of Engineering and Technology (IET)",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2020,
+            "month": 3,
+            "day": null,
+            "source_field": "published-online"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": "2",
+        "source": "crossref"
+    },
+    "issue": {
+        "value": "1",
+        "source": "crossref"
+    },
+    "pages": {
+        "value": "14-21",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 61,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}

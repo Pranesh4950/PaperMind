@@ -1,0 +1,70 @@
+{
+    "document_id": "paper_013_a_review_of_uav_path_planning_algorithms_and_obstacle_avoidance_methods_for_remote_sensing",
+    "title": {
+        "value": "A Review of UAV Path-Planning Algorithms and Obstacle Avoidance Methods for Remote Sensing Applications",
+        "source": "crossref"
+    },
+    "authors": {
+        "value": [
+            "Dipraj Debnath",
+            "Fernando Vanegas",
+            "Juan Sandino",
+            "Ahmad Faizul Hawary",
+            "Felipe Gonzalez"
+        ],
+        "source": "crossref"
+    },
+    "doi": {
+        "value": "10.3390/rs16214019",
+        "source": "crossref"
+    },
+    "abstract": {
+        "value": "The rapid development of uncrewed aerial vehicles (UAVs) has significantly increased their usefulness in various fields, particularly in remote sensing. This paper provides a comprehensive review of UAV path planning, obstacle detection, and avoidance methods, with a focus on its utilisation in both single and multiple UAV platforms. The paper classifies the algorithms into two main categories: (1) global and local path-planning approaches in single UAVs; and (2) multi-UAV path-planning methods. It further analyses obstacle detection and avoidance methods, as well as their capacity to adapt, optimise, and compute efficiently in different operational environments. The outcomes highlight the advantages and limitations of each method, offering valuable information regarding their suitability for remote sensing applications, such as precision agriculture, urban mapping, and ecological surveillance. Additionally, this review also identifies limitations in the existing research, specifically in multi-UAV frameworks, and provides recommendations for future developments to improve the adaptability and effectiveness of UAV operations in dynamic and complex situations.",
+        "source": "crossref"
+    },
+    "keywords": {
+        "value": [
+            "UAV",
+            "path planning",
+            "optimisation",
+            "collision avoidance",
+            "obstacle detection",
+            "remote sensing applications"
+        ],
+        "source": "docling"
+    },
+    "journal": {
+        "value": "Remote Sensing",
+        "source": "crossref"
+    },
+    "publisher": {
+        "value": "MDPI AG",
+        "source": "crossref"
+    },
+    "publication_date": {
+        "value": {
+            "year": 2024,
+            "month": 10,
+            "day": 29,
+            "source_field": "published-online"
+        },
+        "source": "crossref"
+    },
+    "volume": {
+        "value": "16",
+        "source": "crossref"
+    },
+    "issue": {
+        "value": "21",
+        "source": "crossref"
+    },
+    "pages": {
+        "value": "4019",
+        "source": "crossref"
+    },
+    "reference_count": {
+        "value": 135,
+        "source": "crossref"
+    },
+    "crossref_status": "success"
+}
